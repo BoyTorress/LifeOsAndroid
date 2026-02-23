@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pulsing green dot indicator -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <layer-list>
+            <!-- Outer glow -->
+            <item>
+                <shape android:shape="oval">
+                    <solid android:color="#4D32D74B" />
+                    <size android:width="12dp" android:height="12dp" />
+                </shape>
+            </item>
+            <!-- Inner dot -->
+            <item android:top="2dp" android:bottom="2dp" android:left="2dp" android:right="2dp">
+                <shape android:shape="oval">
+                    <solid android:color="#FF32D74B" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>

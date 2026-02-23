@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Net profit highlight with green accent -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    
+    <!-- Background with green tint -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="linear"
+                android:angle="135"
+                android:startColor="#1A32D74B"
+                android:endColor="#0D32D74B" />
+            <corners android:radius="20dp" />
+        </shape>
+    </item>
+    
+    <!-- Border with stronger green -->
+    <item>
+        <shape android:shape="rectangle">
+            <stroke
+                android:width="1.5dp"
+                android:color="#3332D74B" />
+            <corners android:radius="20dp" />
+        </shape>
+    </item>
+    
+</layer-list>

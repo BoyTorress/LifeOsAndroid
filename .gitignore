@@ -1,0 +1,46 @@
+# LifeOS Android Project
+
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Local configuration
+local.properties
+*.properties
+
+# Heap dumps (memory analysis files)
+*.hprof
+
+# Logs and build artifacts
+*.log
+*.txt
+build/
+.gradle/
+*.hprof
+
+# Android/IntelliJ
+*.dex
+*.class
+*.o
+*.so
+
+# Signing
+*.jks
+*.keystore
+
+# Crash reports
+hs_err_pid*
+
+# Test outputs
+/captures
+.externalNativeBuild
+.cxx
+
+# Kotlin
+*.kotlin_module

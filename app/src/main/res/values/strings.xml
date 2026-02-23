@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LifeOS</string>
+    <string name="accessibility_service_description">LifeOS necesita acceso de accesibilidad para detectar ofertas de Uber Driver y mostrar información de rentabilidad.</string>
+</resources>

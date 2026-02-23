@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    
+    <!-- ═══════════════════════════════════════════════════════════════════ -->
+    <!-- APPLE-INSPIRED COLOR SYSTEM -->
+    <!-- Based on iOS Design Guidelines and Human Interface Guidelines -->
+    <!-- ═══════════════════════════════════════════════════════════════════ -->
+    
+    <!-- Background Colors (Dark Theme) -->
+    <color name="black">#FF000000</color>
+    <color name="overlay_glass_background">#E61C1C1E</color>
+    <color name="surface">#FF1C1C1E</color>
+    <color name="surface_elevated">#FF2C2C2E</color>
+    <color name="surface_highlight">#FF3A3A3C</color>
+    
+    <!-- Neon Green (Activity Rings Inspired) -->
+    <color name="neon_green">#FF32D74B</color>
+    <color name="neon_green_dark">#FF30D158</color>
+    <color name="neon_green_light">#FF64D2FF</color>
+    <color name="neon_green_ripple">#4D32D74B</color>
+    
+    <!-- Neon Red (System Red) -->
+    <color name="neon_red">#FFFF453A</color>
+    <color name="neon_red_ripple">#4DFF453A</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#FF98989D</color>
+    <color name="text_tertiary">#FF636366</color>
+    
+    <!-- Button Colors -->
+    <color name="btn_accept_bg">#FF32D74B</color>
+    <color name="btn_reject_bg">#1AFF453A</color>
+    <color name="btn_reject_text">#FFFF453A</color>
+    
+    <!-- Status Colors -->
+    <color name="overlay_stroke_green">#FF32D74B</color>
+    <color name="warning_yellow">#FFFFD60A</color>
+    
+    <!-- Legacy Support (backward compatibility) -->
+    <color name="btn_accept_bg_transparent">#1A32D74B</color>
+    <color name="btn_reject_bg_transparent">#1AFF453A</color>
+    
+</resources>
